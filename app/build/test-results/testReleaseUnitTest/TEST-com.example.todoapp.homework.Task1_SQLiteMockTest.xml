@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.todoapp.homework.Task1_SQLiteMockTest" tests="7" skipped="7" failures="0" errors="0" timestamp="2025-08-20T07:28:04" hostname="n-msk-macltg8" time="0.0">
+  <properties/>
+  <testcase name="test getAllTodos returns all tasks from database" classname="com.example.todoapp.homework.Task1_SQLiteMockTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="test searchTodos returns filtered tasks" classname="com.example.todoapp.homework.Task1_SQLiteMockTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="test toggleCompletion changes task status" classname="com.example.todoapp.homework.Task1_SQLiteMockTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="test insertTodo saves locally when no network" classname="com.example.todoapp.homework.Task1_SQLiteMockTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="test deleteCompletedTodos removes only completed tasks" classname="com.example.todoapp.homework.Task1_SQLiteMockTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="test getStatistics returns correct counts" classname="com.example.todoapp.homework.Task1_SQLiteMockTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="test getTodosByPriority returns filtered tasks" classname="com.example.todoapp.homework.Task1_SQLiteMockTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

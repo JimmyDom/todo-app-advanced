@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.todoapp.background.SyncManagerTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2025-08-20T07:28:02" hostname="n-msk-macltg8" time="1.491">
+  <properties/>
+  <testcase name="startOneTimeSync schedules one-time work with network constraint" classname="com.example.todoapp.background.SyncManagerTest" time="1.366"/>
+  <testcase name="multiple calls to startOneTimeSync replace existing work" classname="com.example.todoapp.background.SyncManagerTest" time="0.01"/>
+  <testcase name="startOneTimeSync replaces existing work" classname="com.example.todoapp.background.SyncManagerTest" time="0.009"/>
+  <testcase name="startPeriodicSync sets backoff policy" classname="com.example.todoapp.background.SyncManagerTest" time="0.019"/>
+  <testcase name="getSyncStatus returns LiveData of work info" classname="com.example.todoapp.background.SyncManagerTest" time="0.046"/>
+  <testcase name="startPeriodicSync sets network constraint" classname="com.example.todoapp.background.SyncManagerTest" time="0.008"/>
+  <testcase name="stopPeriodicSync cancels periodic work" classname="com.example.todoapp.background.SyncManagerTest" time="0.008"/>
+  <testcase name="cancelAllSync cancels both periodic and one-time work" classname="com.example.todoapp.background.SyncManagerTest" time="0.008"/>
+  <testcase name="startPeriodicSync schedules periodic work with correct parameters" classname="com.example.todoapp.background.SyncManagerTest" time="0.01"/>
+  <testcase name="multiple calls to startPeriodicSync keep existing work" classname="com.example.todoapp.background.SyncManagerTest" time="0.007"/>
+  <system-out><![CDATA[WARNING: No manifest file found at ./AndroidManifest.xml.
+Falling back to the Android OS resources only.
+To remove this warning, annotate your test class with @Config(manifest=Config.NONE).
+]]></system-out>
+  <system-err><![CDATA[No such manifest file: ./AndroidManifest.xml
+WARNING: A Java agent has been loaded dynamically (/Users/rualtg8/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.14.6/46e2545d7a97b6ccb195621650c5957279eb4812/byte-buddy-agent-1.14.6.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>

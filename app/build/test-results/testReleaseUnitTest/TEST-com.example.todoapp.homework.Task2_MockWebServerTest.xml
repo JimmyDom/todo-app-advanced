@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.todoapp.homework.Task2_MockWebServerTest" tests="9" skipped="9" failures="0" errors="0" timestamp="2025-08-20T07:28:04" hostname="n-msk-macltg8" time="0.0">
+  <properties/>
+  <testcase name="test POST creates new todo and returns it with id" classname="com.example.todoapp.homework.Task2_MockWebServerTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="test GET all todos returns list of tasks" classname="com.example.todoapp.homework.Task2_MockWebServerTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="test request contains correct headers" classname="com.example.todoapp.homework.Task2_MockWebServerTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="test handles 404 error correctly" classname="com.example.todoapp.homework.Task2_MockWebServerTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="test PUT updates existing todo" classname="com.example.todoapp.homework.Task2_MockWebServerTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="test GET todo by id returns single task" classname="com.example.todoapp.homework.Task2_MockWebServerTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="test batch sync sends multiple todos" classname="com.example.todoapp.homework.Task2_MockWebServerTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="test DELETE removes todo" classname="com.example.todoapp.homework.Task2_MockWebServerTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="test request timeout throws exception" classname="com.example.todoapp.homework.Task2_MockWebServerTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
