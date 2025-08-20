@@ -29,15 +29,15 @@
 17-->/Users/rualtg8/AquaProjects/todo-app-advanced/app/src/main/AndroidManifest.xml:11:22-84
 18
 19    <permission
-19-->[androidx.core:core:1.13.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/0da21a2d567ab48cd4f6a3f457aa9ff4/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+19-->[androidx.core:core:1.13.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/0da21a2d567ab48cd4f6a3f457aa9ff4/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
 20        android:name="com.example.todoapp.advanced.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-20-->[androidx.core:core:1.13.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/0da21a2d567ab48cd4f6a3f457aa9ff4/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+20-->[androidx.core:core:1.13.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/0da21a2d567ab48cd4f6a3f457aa9ff4/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
 21        android:protectionLevel="signature" />
-21-->[androidx.core:core:1.13.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/0da21a2d567ab48cd4f6a3f457aa9ff4/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+21-->[androidx.core:core:1.13.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/0da21a2d567ab48cd4f6a3f457aa9ff4/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
 22
 23    <uses-permission android:name="com.example.todoapp.advanced.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-23-->[androidx.core:core:1.13.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/0da21a2d567ab48cd4f6a3f457aa9ff4/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
-23-->[androidx.core:core:1.13.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/0da21a2d567ab48cd4f6a3f457aa9ff4/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+23-->[androidx.core:core:1.13.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/0da21a2d567ab48cd4f6a3f457aa9ff4/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+23-->[androidx.core:core:1.13.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/0da21a2d567ab48cd4f6a3f457aa9ff4/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
 24
 25    <application
 25-->/Users/rualtg8/AquaProjects/todo-app-advanced/app/src/main/AndroidManifest.xml:13:5-75:19
@@ -46,7 +46,7 @@
 27        android:allowBackup="true"
 27-->/Users/rualtg8/AquaProjects/todo-app-advanced/app/src/main/AndroidManifest.xml:15:9-35
 28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-28-->[androidx.core:core:1.13.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/0da21a2d567ab48cd4f6a3f457aa9ff4/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+28-->[androidx.core:core:1.13.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/0da21a2d567ab48cd4f6a3f457aa9ff4/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
 29        android:debuggable="true"
 30        android:extractNativeLibs="false"
 31        android:label="@string/app_name"
@@ -143,266 +143,266 @@
 80-->/Users/rualtg8/AquaProjects/todo-app-advanced/app/src/main/AndroidManifest.xml:73:13-53
 81
 82        <provider
-82-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:29:9-37:20
+82-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:29:9-37:20
 83            android:name="androidx.startup.InitializationProvider"
-83-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:30:13-67
+83-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:30:13-67
 84            android:authorities="com.example.todoapp.advanced.androidx-startup"
-84-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:31:13-68
+84-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:31:13-68
 85            android:exported="false" >
-85-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:32:13-37
+85-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:32:13-37
 86            <meta-data
-86-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:34:13-36:52
+86-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:34:13-36:52
 87                android:name="androidx.work.WorkManagerInitializer"
-87-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:35:17-68
+87-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:35:17-68
 88                android:value="androidx.startup" />
-88-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:36:17-49
+88-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:36:17-49
 89            <meta-data
-89-->[androidx.emoji2:emoji2:1.3.0] /Users/rualtg8/.gradle/caches/8.11.1/transforms/f093aafa898d49726e8415c673d09415/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+89-->[androidx.emoji2:emoji2:1.3.0] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/f093aafa898d49726e8415c673d09415/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
 90                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-90-->[androidx.emoji2:emoji2:1.3.0] /Users/rualtg8/.gradle/caches/8.11.1/transforms/f093aafa898d49726e8415c673d09415/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+90-->[androidx.emoji2:emoji2:1.3.0] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/f093aafa898d49726e8415c673d09415/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
 91                android:value="androidx.startup" />
-91-->[androidx.emoji2:emoji2:1.3.0] /Users/rualtg8/.gradle/caches/8.11.1/transforms/f093aafa898d49726e8415c673d09415/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+91-->[androidx.emoji2:emoji2:1.3.0] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/f093aafa898d49726e8415c673d09415/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
 92            <meta-data
-92-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/rualtg8/.gradle/caches/8.11.1/transforms/7e13db29238f833e34d571e72b4dbccc/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+92-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/7e13db29238f833e34d571e72b4dbccc/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
 93                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-93-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/rualtg8/.gradle/caches/8.11.1/transforms/7e13db29238f833e34d571e72b4dbccc/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+93-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/7e13db29238f833e34d571e72b4dbccc/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
 94                android:value="androidx.startup" />
-94-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/rualtg8/.gradle/caches/8.11.1/transforms/7e13db29238f833e34d571e72b4dbccc/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+94-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/7e13db29238f833e34d571e72b4dbccc/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
 95            <meta-data
-95-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
 96                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-96-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+96-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
 97                android:value="androidx.startup" />
-97-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
 98        </provider>
 99
 100        <service
-100-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:39:9-45:35
+100-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:39:9-45:35
 101            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
-101-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:40:13-88
+101-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:40:13-88
 102            android:directBootAware="false"
-102-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:41:13-44
+102-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:41:13-44
 103            android:enabled="@bool/enable_system_alarm_service_default"
-103-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:42:13-72
+103-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:42:13-72
 104            android:exported="false" />
-104-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:43:13-37
+104-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:43:13-37
 105        <service
-105-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:46:9-52:35
+105-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:46:9-52:35
 106            android:name="androidx.work.impl.background.systemjob.SystemJobService"
-106-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:47:13-84
+106-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:47:13-84
 107            android:directBootAware="false"
-107-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:48:13-44
+107-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:48:13-44
 108            android:enabled="@bool/enable_system_job_service_default"
-108-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:49:13-70
+108-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:49:13-70
 109            android:exported="true"
-109-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:50:13-36
+109-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:50:13-36
 110            android:permission="android.permission.BIND_JOB_SERVICE" />
-110-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:51:13-69
+110-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:51:13-69
 111
 112        <receiver
-112-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:61:9-66:35
+112-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:61:9-66:35
 113            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
-113-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:62:13-88
+113-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:62:13-88
 114            android:directBootAware="false"
-114-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:63:13-44
+114-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:63:13-44
 115            android:enabled="true"
-115-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:64:13-35
+115-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:64:13-35
 116            android:exported="false" />
-116-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:65:13-37
+116-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:65:13-37
 117        <receiver
-117-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:67:9-77:20
+117-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:67:9-77:20
 118            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
-118-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:68:13-106
+118-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:68:13-106
 119            android:directBootAware="false"
-119-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:69:13-44
+119-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:69:13-44
 120            android:enabled="false"
-120-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:70:13-36
+120-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:70:13-36
 121            android:exported="false" >
-121-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:71:13-37
+121-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:71:13-37
 122            <intent-filter>
-122-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:73:13-76:29
+122-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:73:13-76:29
 123                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
-123-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:74:17-87
-123-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:74:25-84
+123-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:74:17-87
+123-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:74:25-84
 124                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
-124-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:75:17-90
-124-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:75:25-87
+124-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:75:17-90
+124-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:75:25-87
 125            </intent-filter>
 126        </receiver>
 127        <receiver
-127-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:78:9-88:20
+127-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:78:9-88:20
 128            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
-128-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:79:13-104
+128-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:79:13-104
 129            android:directBootAware="false"
-129-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:80:13-44
+129-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:80:13-44
 130            android:enabled="false"
-130-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:81:13-36
+130-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:81:13-36
 131            android:exported="false" >
-131-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:82:13-37
+131-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:82:13-37
 132            <intent-filter>
-132-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:84:13-87:29
+132-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:84:13-87:29
 133                <action android:name="android.intent.action.BATTERY_OKAY" />
-133-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:85:17-77
-133-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:85:25-74
+133-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:85:17-77
+133-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:85:25-74
 134                <action android:name="android.intent.action.BATTERY_LOW" />
-134-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:86:17-76
-134-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:86:25-73
+134-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:86:17-76
+134-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:86:25-73
 135            </intent-filter>
 136        </receiver>
 137        <receiver
-137-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:89:9-99:20
+137-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:89:9-99:20
 138            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
-138-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:90:13-104
+138-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:90:13-104
 139            android:directBootAware="false"
-139-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:91:13-44
+139-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:91:13-44
 140            android:enabled="false"
-140-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:92:13-36
+140-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:92:13-36
 141            android:exported="false" >
-141-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:93:13-37
+141-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:93:13-37
 142            <intent-filter>
-142-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:95:13-98:29
+142-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:95:13-98:29
 143                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
-143-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:96:17-83
-143-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:96:25-80
+143-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:96:17-83
+143-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:96:25-80
 144                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
-144-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:97:17-82
-144-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:97:25-79
+144-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:97:17-82
+144-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:97:25-79
 145            </intent-filter>
 146        </receiver>
 147        <receiver
-147-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:100:9-109:20
+147-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:100:9-109:20
 148            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
-148-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:101:13-103
+148-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:101:13-103
 149            android:directBootAware="false"
-149-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:102:13-44
+149-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:102:13-44
 150            android:enabled="false"
-150-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:103:13-36
+150-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:103:13-36
 151            android:exported="false" >
-151-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:104:13-37
+151-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:104:13-37
 152            <intent-filter>
-152-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:106:13-108:29
+152-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:106:13-108:29
 153                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
-153-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:107:17-79
-153-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:107:25-76
+153-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:107:17-79
+153-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:107:25-76
 154            </intent-filter>
 155        </receiver>
 156        <receiver
-156-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:110:9-121:20
+156-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:110:9-121:20
 157            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
-157-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:111:13-88
+157-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:111:13-88
 158            android:directBootAware="false"
-158-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:112:13-44
+158-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:112:13-44
 159            android:enabled="false"
-159-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:113:13-36
+159-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:113:13-36
 160            android:exported="false" >
-160-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:114:13-37
+160-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:114:13-37
 161            <intent-filter>
-161-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:116:13-120:29
+161-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:116:13-120:29
 162                <action android:name="android.intent.action.BOOT_COMPLETED" />
 162-->/Users/rualtg8/AquaProjects/todo-app-advanced/app/src/main/AndroidManifest.xml:46:17-79
 162-->/Users/rualtg8/AquaProjects/todo-app-advanced/app/src/main/AndroidManifest.xml:46:25-76
 163                <action android:name="android.intent.action.TIME_SET" />
-163-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:118:17-73
-163-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:118:25-70
+163-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:118:17-73
+163-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:118:25-70
 164                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
-164-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:119:17-81
-164-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:119:25-78
+164-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:119:17-81
+164-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:119:25-78
 165            </intent-filter>
 166        </receiver>
 167        <receiver
-167-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:122:9-131:20
+167-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:122:9-131:20
 168            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
-168-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:123:13-99
+168-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:123:13-99
 169            android:directBootAware="false"
-169-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:124:13-44
+169-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:124:13-44
 170            android:enabled="@bool/enable_system_alarm_service_default"
-170-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:125:13-72
+170-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:125:13-72
 171            android:exported="false" >
-171-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:126:13-37
+171-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:126:13-37
 172            <intent-filter>
-172-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:128:13-130:29
+172-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:128:13-130:29
 173                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
-173-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:129:17-98
-173-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:129:25-95
+173-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:129:17-98
+173-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:129:25-95
 174            </intent-filter>
 175        </receiver>
 176        <receiver
-176-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:132:9-142:20
+176-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:132:9-142:20
 177            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
-177-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:133:13-78
+177-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:133:13-78
 178            android:directBootAware="false"
-178-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:134:13-44
+178-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:134:13-44
 179            android:enabled="true"
-179-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:135:13-35
+179-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:135:13-35
 180            android:exported="true"
-180-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:136:13-36
+180-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:136:13-36
 181            android:permission="android.permission.DUMP" >
-181-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:137:13-57
+181-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:137:13-57
 182            <intent-filter>
-182-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:139:13-141:29
+182-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:139:13-141:29
 183                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
-183-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:140:17-88
-183-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:140:25-85
+183-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:140:17-88
+183-->[androidx.work:work-runtime:2.9.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/b1224bd487278f37e2de27bde1945a9c/transformed/work-runtime-2.9.1/AndroidManifest.xml:140:25-85
 184            </intent-filter>
 185        </receiver>
 186
 187        <activity
-187-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/rualtg8/.gradle/caches/8.11.1/transforms/23fb4a19316e0d9c897adf191e9740a4/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+187-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/23fb4a19316e0d9c897adf191e9740a4/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
 188            android:name="androidx.compose.ui.tooling.PreviewActivity"
-188-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/rualtg8/.gradle/caches/8.11.1/transforms/23fb4a19316e0d9c897adf191e9740a4/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+188-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/23fb4a19316e0d9c897adf191e9740a4/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
 189            android:exported="true" />
-189-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/rualtg8/.gradle/caches/8.11.1/transforms/23fb4a19316e0d9c897adf191e9740a4/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+189-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/23fb4a19316e0d9c897adf191e9740a4/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
 190        <activity
-190-->[androidx.compose.ui:ui-test-manifest:1.7.6] /Users/rualtg8/.gradle/caches/8.11.1/transforms/6248aed9e1e1877ff21edaf772a678a1/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:23:9-25:39
+190-->[androidx.compose.ui:ui-test-manifest:1.7.6] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/6248aed9e1e1877ff21edaf772a678a1/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:23:9-25:39
 191            android:name="androidx.activity.ComponentActivity"
-191-->[androidx.compose.ui:ui-test-manifest:1.7.6] /Users/rualtg8/.gradle/caches/8.11.1/transforms/6248aed9e1e1877ff21edaf772a678a1/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:24:13-63
+191-->[androidx.compose.ui:ui-test-manifest:1.7.6] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/6248aed9e1e1877ff21edaf772a678a1/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:24:13-63
 192            android:exported="true" />
-192-->[androidx.compose.ui:ui-test-manifest:1.7.6] /Users/rualtg8/.gradle/caches/8.11.1/transforms/6248aed9e1e1877ff21edaf772a678a1/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:25:13-36
+192-->[androidx.compose.ui:ui-test-manifest:1.7.6] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/6248aed9e1e1877ff21edaf772a678a1/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:25:13-36
 193
 194        <service
-194-->[androidx.room:room-runtime:2.6.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/d22b9eab845082488fe106d90c20d08e/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+194-->[androidx.room:room-runtime:2.6.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/d22b9eab845082488fe106d90c20d08e/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
 195            android:name="androidx.room.MultiInstanceInvalidationService"
-195-->[androidx.room:room-runtime:2.6.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/d22b9eab845082488fe106d90c20d08e/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+195-->[androidx.room:room-runtime:2.6.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/d22b9eab845082488fe106d90c20d08e/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
 196            android:directBootAware="true"
-196-->[androidx.room:room-runtime:2.6.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/d22b9eab845082488fe106d90c20d08e/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+196-->[androidx.room:room-runtime:2.6.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/d22b9eab845082488fe106d90c20d08e/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
 197            android:exported="false" />
-197-->[androidx.room:room-runtime:2.6.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/d22b9eab845082488fe106d90c20d08e/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+197-->[androidx.room:room-runtime:2.6.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/d22b9eab845082488fe106d90c20d08e/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
 198
 199        <receiver
-199-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+199-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
 200            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-200-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+200-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
 201            android:directBootAware="false"
-201-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+201-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
 202            android:enabled="true"
-202-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+202-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
 203            android:exported="true"
-203-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+203-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
 204            android:permission="android.permission.DUMP" >
-204-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+204-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
 205            <intent-filter>
-205-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+205-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
 206                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-206-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
-206-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+206-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+206-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
 207            </intent-filter>
 208            <intent-filter>
-208-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+208-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
 209                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-209-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
-209-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+209-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+209-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
 210            </intent-filter>
 211            <intent-filter>
-211-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+211-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
 212                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-212-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
-212-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+212-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+212-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
 213            </intent-filter>
 214            <intent-filter>
-214-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+214-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
 215                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-215-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
-215-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.gradle/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+215-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+215-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/rualtg8/.sdkman/candidates/gradle/current/caches/8.11.1/transforms/8222e6e9c35fb5de880970803e790bc9/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
 216            </intent-filter>
 217        </receiver>
 218    </application>
