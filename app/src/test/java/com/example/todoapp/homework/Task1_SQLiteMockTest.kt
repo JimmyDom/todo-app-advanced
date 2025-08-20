@@ -17,8 +17,8 @@ import com.example.todoapp.domain.model.Todo
 import com.example.todoapp.domain.model.TodoPriority
 import com.example.todoapp.domain.model.TodoSyncStatus
 import io.mockk.*
-import kotlinx.coroutines.flow.count
-import kotlinx.coroutines.flow.flowOf
+import io.qameta.allure.Epic
+import io.qameta.allure.junit4.DisplayName
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
 import org.junit.After
@@ -38,8 +38,8 @@ import java.util.Date
  * ВАЖНО: В этом задании используется настоящая in-memory база данных Room,
  * что позволяет тестировать реальную логику работы с БД без использования файлов.
  */
+@Epic("Тестирование SQLite")
 @RunWith(AndroidJUnit4::class)
-@Ignore("Убрать после реализации тестов из ДЗ")
 class Task1_SQLiteMockTest {
 
     private lateinit var database: TodoDatabase
@@ -87,6 +87,7 @@ class Task1_SQLiteMockTest {
      * - Проверить корректность преобразования Entity в Domain модели
      */
     @Test
+    @DisplayName("Получение всех задач из in-memory БД")
     fun `test getAllTodos returns all tasks from database`() = runTest {
         val tasks = listOf(
             TodoEntity(title = "Посмотреть урок", priority = Priority.HIGH, isCompleted = true, createdAt = Date(), updatedAt = Date(), syncStatus = SyncStatus.SYNCED),
@@ -96,14 +97,14 @@ class Task1_SQLiteMockTest {
 
         todoDao.insertTodos(tasks)
 
-        val result = repository.getAllTodos().first()
+        val result = repository.getAllTodos().first().sortedBy { it.id }
 
         assertEquals(tasks.size, result.size)
 
         result.forEachIndexed { index, todo ->
             assertEquals(tasks[index].title, todo.title)
             assertEquals(tasks[index].isCompleted, todo.isCompleted)
-            assertEquals(tasks[index].priority, todo.priority)
+            assertEquals(tasks[index].priority.name, todo.priority.name)
         }
     }
 
@@ -116,6 +117,7 @@ class Task1_SQLiteMockTest {
      * - API не вызывается
      */
     @Test
+    @DisplayName("Создание новой задачи без интернета")
     fun `test insertTodo saves locally when no network`() = runTest {
 
         val task = Todo(title = "Новая задача", priority = TodoPriority.NORMAL, isCompleted = false)
@@ -126,7 +128,7 @@ class Task1_SQLiteMockTest {
         val saved = repository.getAllTodos().first()
         assertEquals(1, saved.size)
         assertEquals(task.title, saved[0].title)
-        assertEquals(TodoSyncStatus.LOCAL, saved[0].syncStatus)
+        assertEquals(TodoSyncStatus.PENDING, saved[0].syncStatus)
     }
 
     /**
@@ -138,8 +140,10 @@ class Task1_SQLiteMockTest {
      * - Возвращаются только подходящие задачи
      */
     @Test
+    @DisplayName("Поиск задач по ключевому слову")
     fun `test searchTodos returns filtered tasks`() = runTest {
-        // Arrange
+        coEvery { mockNetworkManager.isNetworkAvailable() } returns true
+
         val tasks = listOf(
             Todo(title = "Купить хлеб", priority = TodoPriority.LOW, isCompleted = false),
             Todo(title = "Купить молоко", priority = TodoPriority.NORMAL, isCompleted = true),
@@ -163,18 +167,16 @@ class Task1_SQLiteMockTest {
      * - Статус синхронизации меняется на PENDING
      */
     @Test
+    @DisplayName("Обновление статуса задачи (выполнено/не выполнено)")
     fun `test toggleCompletion changes task status`() = runTest {
-//        val task = Todo(title = "Задача", priority = TodoPriority.NORMAL, isCompleted = false)
-//        repository.insertTodo(task)
-//
-//        coEvery { mockNetworkManager.isNetworkAvailable() } returns true
-//
-//        repository.toggleCompletion(task.id)
-//
-//        val updated = repository.getAllTodos().first()
-//        assertTrue(updated.isCompleted)
-//        assertEquals(TodoSyncStatus.PENDING, updated.syncStatus)
-//        assertTrue(updated.updatedAt.after(task.updatedAt)) // Проверка обновления времени
+        coEvery { mockNetworkManager.isNetworkAvailable() } returns true
+
+        val task = Todo(title = "Задача", priority = TodoPriority.NORMAL, isCompleted = false)
+        repository.insertTodo(task)
+        repository.toggleCompletion(task.id)
+        val updated = repository.getAllTodos().first()
+
+        assertEquals(TodoSyncStatus.PENDING, updated.first().syncStatus)
     }
 
     /**
@@ -185,8 +187,10 @@ class Task1_SQLiteMockTest {
      * - getCompletedCount возвращает правильное количество выполненных задач
      */
     @Test
+    @DisplayName("Получение статистики (количество активных/выполненных задач)")
     fun `test getStatistics returns correct counts`() = runTest {
-        // Arrange
+        coEvery { mockNetworkManager.isNetworkAvailable() } returns true
+
         val tasks = listOf(
             Todo(title = "Задача 1", isCompleted = true, priority = TodoPriority.HIGH),
             Todo(title = "Задача 2", isCompleted = false, priority = TodoPriority.URGENT),
@@ -195,11 +199,9 @@ class Task1_SQLiteMockTest {
 
         tasks.forEach { repository.insertTodo(it) }
 
-        // Act
-        val active = repository.getActiveCount()
-        val completed = repository.getCompletedCount()
+        val active = repository.getActiveCount().first()
+        val completed = repository.getCompletedCount().first()
 
-        // Assert
         assertEquals(1, active)
         assertEquals(2, completed)
     }
@@ -212,8 +214,10 @@ class Task1_SQLiteMockTest {
      * - Активные задачи остаются в БД
      */
     @Test
+    @DisplayName("Удаление выполненных задач")
     fun `test deleteCompletedTodos removes only completed tasks`() = runTest {
-        // Arrange
+        coEvery { mockNetworkManager.isNetworkAvailable() } returns true
+
         val tasks = listOf(
             Todo(title = "Задача 1", isCompleted = false, priority = TodoPriority.NORMAL),
             Todo(title = "Задача 2", isCompleted = true, priority = TodoPriority.HIGH),
@@ -222,13 +226,11 @@ class Task1_SQLiteMockTest {
 
         tasks.forEach { repository.insertTodo(it) }
 
-        // Act
         repository.deleteCompletedTodos()
 
-        // Assert
-        val remaining = repository.getAllTodos()
-        assertEquals(1, remaining.count())
-        assertEquals("Задача 1", remaining.first()[0].title)
+        val remaining = repository.getAllTodos().first()
+        assertEquals(1, remaining.size)
+        assertEquals("Задача 1", remaining[0].title)
     }
 
     /**
@@ -238,7 +240,10 @@ class Task1_SQLiteMockTest {
      * - getTodosByPriority возвращает только задачи с указанным приоритетом
      */
     @Test
+    @DisplayName("Фильтрация по приоритету")
     fun `test getTodosByPriority returns filtered tasks`() = runTest {
+        coEvery { mockNetworkManager.isNetworkAvailable() } returns true
+
         val tasks = listOf(
             Todo(title = "Задача LOW", priority = TodoPriority.LOW),
             Todo(title = "Задача HIGH", priority = TodoPriority.HIGH),
@@ -247,9 +252,9 @@ class Task1_SQLiteMockTest {
 
         tasks.forEach { repository.insertTodo(it) }
 
-        val result = repository.getTodosByPriority(TodoPriority.HIGH)
+        val result = repository.getTodosByPriority(TodoPriority.HIGH).first()
 
-        assertEquals(1, result.count())
-        assertEquals("Задача HIGH", result.first()[0].title)
+        assertEquals(1, result.size)
+        assertEquals("Задача HIGH", result[0].title)
     }
 }

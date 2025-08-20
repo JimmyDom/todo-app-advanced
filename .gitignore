@@ -4,3 +4,5 @@ allure-results/
 target/
 .allure
 /build/
+app/build
+app/.gradle
