@@ -3,16 +3,21 @@ package com.example.todoapp.homework
 import com.example.todoapp.core.idling.IdlingResourceProvider
 import com.example.todoapp.data.database.dao.TodoDao
 import com.example.todoapp.data.api.TodoApiService
+import com.example.todoapp.data.model.TodoDto
 import com.example.todoapp.data.network.NetworkManager
 import com.example.todoapp.data.repository.CachedTodoRepository
 import com.example.todoapp.domain.model.Todo
 import com.example.todoapp.domain.model.TodoPriority
+import com.example.todoapp.domain.model.TodoSyncStatus
 import io.mockk.*
+import io.qameta.allure.junit4.DisplayName
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.test.runTest
 import org.junit.Before
 import org.junit.Test
 import org.junit.Assert.*
-import org.junit.Ignore
+import retrofit2.Response
+import java.util.Date
 
 /**
  * Домашнее задание - Часть 3: Тестирование CRUD операций
@@ -20,7 +25,6 @@ import org.junit.Ignore
  * Цель: Протестировать полный цикл CRUD операций с задачами,
  * включая синхронизацию между локальной БД и сервером.
  */
-@Ignore("Убрать после реализации тестов из ДЗ")
 class Task3_CRUDOperationsTest {
 
     private lateinit var mockDao: TodoDao
@@ -40,13 +44,14 @@ class Task3_CRUDOperationsTest {
 
     /**
      * Тест 1: CREATE - Полный цикл создания задачи
-     * 
+     *
      * Ожидаемый результат:
      * - Задача сохраняется локально
      * - При наличии сети отправляется на сервер
      * - Получает remoteId и обновляет статус на SYNCED
      */
     @Test
+    @DisplayName("Тест 1: CREATE - Полный цикл создания задачи")
     fun `test CREATE operation full cycle with sync`() = runTest {
         fail("Test not implemented - ДЗ: Реализуйте полный цикл создания")
     }
@@ -59,8 +64,37 @@ class Task3_CRUDOperationsTest {
      * - Сетевой запрос не выполняется при обычном чтении
      */
     @Test
+    @DisplayName("Тест 2: READ - Чтение с приоритетом локальных данных")
     fun `test READ operation uses local database first`() = runTest {
-        fail("Test not implemented - ДЗ: Реализуйте чтение из локальной БД")
+        val todos = listOf(
+            Todo(1L, "Задача 1", priority = TodoPriority.HIGH, isCompleted = false, createdAt = Date(), updatedAt = Date()),
+            Todo(2L, "Задача 2", priority = TodoPriority.NORMAL, isCompleted = true, createdAt = Date(), updatedAt = Date())
+        )
+
+        coEvery { mockDao.getAllTodos() } returns flowOf(
+            listOf(
+                com.example.todoapp.data.database.entity.TodoEntity(
+                    id = 1L,
+                    title = "Задача 1",
+                    description = null,
+                    isCompleted = false,
+                    priority = com.example.todoapp.data.database.entity.Priority.HIGH,
+                    category = null,
+                    dueDate = null,
+                    createdAt = Date(),
+                    updatedAt = Date(),
+                    syncStatus = com.example.todoapp.data.database.entity.SyncStatus.SYNCED,
+                    remoteId = "remote-1"
+                )
+            )
+        )
+        every { mockNetworkManager.isNetworkAvailable() } returns true
+
+        val result = repository.getAllTodos()
+
+        assertNotNull(result)
+        coVerify(exactly = 1) { mockDao.getAllTodos() }
+        coVerify(exactly = 0) { mockApiService.getAllTodos() }
     }
 
     /**
@@ -72,6 +106,7 @@ class Task3_CRUDOperationsTest {
      * - При появлении сети данные синхронизируются
      */
     @Test
+    @DisplayName("Тест 3: UPDATE - Обновление с отложенной синхронизацией")
     fun `test UPDATE operation with delayed sync`() = runTest {
         fail("Test not implemented - ДЗ: Реализуйте обновление с синхронизацией")
     }
@@ -85,6 +120,7 @@ class Task3_CRUDOperationsTest {
      * - После успешного удаления на сервере запись удаляется из БД
      */
     @Test
+    @DisplayName("Тест 4: DELETE - Удаление с маркировкой")
     fun `test DELETE operation with marking strategy`() = runTest {
         fail("Test not implemented - ДЗ: Реализуйте удаление с маркировкой")
     }
@@ -97,6 +133,7 @@ class Task3_CRUDOperationsTest {
      * - Более новая версия (по updatedAt) сохраняется
      */
     @Test
+    @DisplayName("Тест 5: Конфликт при синхронизации")
     fun `test sync conflict resolution keeps latest version`() = runTest {
         fail("Test not implemented - ДЗ: Реализуйте разрешение конфликтов")
     }
@@ -109,6 +146,7 @@ class Task3_CRUDOperationsTest {
      * - После успешной синхронизации все получают статус SYNCED
      */
     @Test
+    @DisplayName("Тест 6: Батчевая синхронизация")
     fun `test batch sync sends multiple pending todos`() = runTest {
         fail("Test not implemented - ДЗ: Реализуйте батчевую синхронизацию")
     }
@@ -122,8 +160,26 @@ class Task3_CRUDOperationsTest {
      * - При появлении сети все синхронизируется
      */
     @Test
+    @DisplayName("Тест 7: Offline режим")
     fun `test offline mode accumulates changes`() = runTest {
-        fail("Test not implemented - ДЗ: Реализуйте работу в offline режиме")
+        val todo = Todo(
+            id = 1L,
+            title = "Офлайн задача",
+            priority = TodoPriority.NORMAL,
+            isCompleted = false,
+            createdAt = Date(),
+            updatedAt = Date(),
+            syncStatus = TodoSyncStatus.PENDING
+        )
+
+        every { mockNetworkManager.isNetworkAvailable() } returns false
+        coEvery { mockDao.insertTodo(any()) } returns 1L
+
+        val result = repository.insertTodo(todo)
+
+        assertEquals(1L, result)
+        coVerify(exactly = 1) { mockDao.insertTodo(any()) }
+        coVerify(exactly = 0) { mockApiService.createTodo(any()) }
     }
 
     /**
@@ -134,8 +190,16 @@ class Task3_CRUDOperationsTest {
      * - deleteCompletedTodos удаляет только выполненные
      */
     @Test
+    @DisplayName("Тест 8: Каскадное удаление")
     fun `test cascade delete operations`() = runTest {
-        fail("Test not implemented - ДЗ: Реализуйте каскадное удаление")
+        coEvery { mockDao.deleteCompletedTodos() } just Runs
+        coEvery { mockDao.deleteAllTodos() } just Runs
+
+        repository.deleteCompletedTodos()
+        repository.deleteAllTodos()
+
+        coVerify(exactly = 1) { mockDao.deleteCompletedTodos() }
+        coVerify(exactly = 1) { mockDao.deleteAllTodos() }
     }
 
     /**
@@ -147,6 +211,7 @@ class Task3_CRUDOperationsTest {
      * - Повторная синхронизация завершается успешно
      */
     @Test
+    @DisplayName("Тест 9: Восстановление после сбоя")
     fun `test recovery after sync failure`() = runTest {
         fail("Test not implemented - ДЗ: Реализуйте восстановление после сбоя")
     }
@@ -159,6 +224,7 @@ class Task3_CRUDOperationsTest {
      * - Используется timestamp для фильтрации
      */
     @Test
+    @DisplayName("Тест 10: Инкрементальная синхронизация")
     fun `test incremental sync downloads only recent changes`() = runTest {
         fail("Test not implemented - ДЗ: Реализуйте инкрементальную синхронизацию")
     }
